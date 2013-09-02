@@ -1,4 +1,4 @@
-# 2.0 - September TBD, 2013
+# 2.1 - September TBD, 2013
 
 * Fully localized, current language English and German
 * Performance improvements
