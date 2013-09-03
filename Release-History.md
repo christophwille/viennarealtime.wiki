@@ -1,6 +1,7 @@
 # 2.1 - September TBD, 2013
 
-* Fully localized, current language English and German
+* Traffic information (in German as provided by Wiener Linien)
+* Fully localized, currently available languages: English and German
 * Performance improvements
 * Bug fix: line ordering (eg in tram lines view)
 * Code refactoring / cleanup
