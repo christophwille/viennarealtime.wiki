@@ -1,6 +1,7 @@
-# 2.1 - September TBD, 2013
 
 Dates shown are the dates when the app was available in the store to the general public.
+
+# 2.1 - September TBD, 2013
 
 * Traffic information (in German as provided by Wiener Linien)
 * Fully localized, currently available languages: English and German
