@@ -8,7 +8,7 @@ Dates shown are the dates when the app was available in the store to the general
 * Bug fix: line ordering (eg in tram lines view)
 * Code refactoring / cleanup
 
-# 2.0 - Setptember 5th, 2013
+# 2.0 - September 5th, 2013
 
 * Show stations by line
 * Use Wiener Linien OGD data
