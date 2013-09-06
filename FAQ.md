@@ -8,6 +8,6 @@ No entries so far.
 
 In den OGD Daten der Wiener Linien werden diese Informationen nicht geliefert (keine Kooperation mit den ÖBB).
 
-## Warum gibt es Routing Funktion? (Kürzester / schnellster Weg von A nach B)
+## Warum gibt es keine Routing Funktion? (Kürzester / schnellster Weg von A nach B)
 
 Diese Funktion ist im Moment im OGD API noch nicht verfügbar, soll aber bald verfügbar werden.
