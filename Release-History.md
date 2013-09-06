@@ -1,5 +1,9 @@
-
 Dates shown are the dates when the app was available in the store to the general public.
+
+# 2.2 - September TBD, 2013
+
+* Pin to start for favorites (see context menu)
+* Performance improvements (Http compression, deferred loading in by lines)
 
 # 2.1 - September TBD, 2013
 
