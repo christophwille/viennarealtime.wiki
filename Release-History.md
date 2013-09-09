@@ -3,9 +3,10 @@ Dates shown are the dates when the app was available in the store to the general
 # 2.2 - September TBD, 2013
 
 * Pin to start for favorites (see context menu)
+* Show international symbol of access when a vehicle is barrier free
 * Performance improvements (Http compression, deferred loading in by lines)
 
-# 2.1 - September TBD, 2013
+# 2.1 - September 9th, 2013
 
 * Traffic information (in German as provided by Wiener Linien)
 * Fully localized, currently available languages: English and German
