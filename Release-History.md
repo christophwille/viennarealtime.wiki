@@ -1,6 +1,6 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-# 2.2 - September TBD, 2013
+# 2.2 - September 13th, 2013
 
 * Pin to start for favorites (see context menu)
 * Show international symbol of access when a vehicle is barrier free
