@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#3.0 - October xx, 2013
+
+* Routing Preview. Station-to-station routing is supported. Feedback requested.
+
 # 2.2 - September 13th, 2013
 
 * Pin to start for favorites (see context menu)
