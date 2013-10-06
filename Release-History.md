@@ -1,8 +1,8 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-#3.0 - October xx, 2013
+#3.0 - October 6th, 2013
 
-* Routing Preview. Station-to-station routing is supported. Feedback requested.
+* Routing Preview. Station-to-station routing is supported. Feedback requested. (Known Bug: It says "changes" instead of "legs")
 
 # 2.2 - September 13th, 2013
 
