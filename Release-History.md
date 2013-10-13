@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#3.1.1 - October TBD, 2013
+
+* Performance improvements (UI responsiveness)
+
 #3.1 - October 11th, 2013
 
 * UI fixes in routing feature
