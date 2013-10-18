@@ -1,6 +1,12 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-#3.1.1 - October TBD, 2013
+#3.2 - October TBD, 2013
+
+* Routing: UI Updates
+* Routing: History
+* Back: implemented for all pages
+
+#3.1.1 - October 18th, 2013
 
 * Performance improvements (UI responsiveness)
 
