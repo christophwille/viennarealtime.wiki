@@ -1,5 +1,10 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#3.3 - November XX, 2013
+
+* URI activation: The app now supports the "vie-pt" scheme. Please see [the test app](https://github.com/christophwille/viennarealtime/blob/master/Source/MundlTransit.ProtocolTester/MainPage.xaml.cs) for the format
+* Bug fixes
+
 #3.2 - October 24th, 2013
 
 * Routing: UI Updates
