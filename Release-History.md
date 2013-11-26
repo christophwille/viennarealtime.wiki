@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#4.0 - November TBD, 2013
+
+* In-app station database update capability (no need for a new version to ship with an updated db)
+
 #3.3 - November 1st, 2013
 
 * URI activation: The app now supports the "vie-pt" scheme. Please see [the test app](https://github.com/christophwille/viennarealtime/blob/master/Source/MundlTransit.ProtocolTester/MainPage.xaml.cs) for the format
