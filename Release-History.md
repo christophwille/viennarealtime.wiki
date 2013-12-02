@@ -1,6 +1,6 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-#4.0 - November TBD, 2013
+#4.0 - December 2nd, 2013
 
 * In-app station database update capability (no need for a new version to ship with an updated db)
 
