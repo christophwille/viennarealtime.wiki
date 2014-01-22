@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#4.1 - January TBD, 2014
+
+* New station database (OGD update)
+
 #4.0 - December 2nd, 2013
 
 * In-app station database update capability (no need for a new version to ship with an updated db)
