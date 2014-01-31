@@ -1,6 +1,6 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-#4.2 - February TBD, 2014
+#4.2 - January 31st, 2014
 
 * Share deep link to departures page for station with friends
 
