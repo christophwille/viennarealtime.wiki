@@ -1,6 +1,6 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
-#4.32 - May 2nd, 2014
+#4.3 - May 2nd, 2014
 
 * Update station database
 * Use Application Insights for Visual Studio Online
