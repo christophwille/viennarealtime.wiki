@@ -1,5 +1,10 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#4.32 - May 2nd, 2014
+
+* Update station database
+* Use Application Insights for Visual Studio Online
+
 #4.2 - January 31st, 2014
 
 * Share deep link to departures page for station with friends
