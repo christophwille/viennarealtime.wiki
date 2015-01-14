@@ -1,5 +1,9 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#5.1 - January 11th, 2015
+
+* Update station database
+
 #5.0 - October 11th, 2014
 
 * Retarget app for Windows Phone 8.1
