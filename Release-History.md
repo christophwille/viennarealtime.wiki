@@ -1,5 +1,10 @@
 Dates shown are the dates when the app was available in the store to the general public.
 
+#5.2 - April 15th, 2015
+
+* Update station database
+* Use SSL urls for wienerlinien.at server
+
 #5.1 - January 11th, 2015
 
 * Update station database
